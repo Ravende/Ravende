@@ -36,12 +36,12 @@
 **Main**
 
 <!-- 주력 기술만: 면접에서 깊게 질문받아도 되는 것 (이력서 기술란과 맞춤) -->
-<img src="https://skillicons.dev/icons?i=java,spring,postgres,mysql&theme=light" />
+<img src="https://skillicons.dev/icons?i=java,spring,postgres,mysql,c,cpp&theme=light" />
 
 **Familiar**
 
 <!-- 써본 기술 -->
-<img src="https://skillicons.dev/icons?i=c,cpp,py,scala,nodejs,react,ts,linux,git&theme=light" />
+<img src="https://skillicons.dev/icons?i=scala,nodejs,react,ts,linux,git&theme=light" />
 
 ### 🌱 Activity
 
@@ -50,7 +50,10 @@
   <img src="https://streak-stats.demolab.com?user=Ravende&hide_border=true&ring=3B5BDB&fire=3B5BDB&currStreakLabel=3B5BDB" height="150" />
 </p>
 
-<!-- 잔디 먹는 뱀: .github/workflows/snake.yml 이 output 브랜치에 SVG를 만들어 줌 (다크/라이트 자동 전환) -->
+<!--
+  잔디 먹는 뱀: 잔디가 더 쌓이면 이 주석을 풀기
+  .github/workflows/snake.yml 이 매일 output 브랜치에 SVG를 갱신하고 있음 (다크/라이트 자동 전환)
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ravende/Ravende/output/snake-dark.svg" />
@@ -58,6 +61,7 @@
     <img alt="contribution snake" src="https://raw.githubusercontent.com/Ravende/Ravende/output/snake.svg" />
   </picture>
 </p>
+-->
 
 ### ✨ Also
 
